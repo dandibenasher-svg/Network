@@ -20,7 +20,7 @@ while True:
     try:
         user_ip = int(ipaddress.IPv4Address(user_ip)) # check if its a valid ipv4 ip
     except ValueError:
-        print("invalid IP address, try again")
+        print("invalid IP address, try again ")
         continue
 
     for i in range(len(routes) - 1, -1, -1): #first -1 is start from the end, second -1 is stop only after reaching the start
